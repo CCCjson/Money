@@ -1,0 +1,34 @@
+# 账号配置文件示例
+# 复制此文件为 accounts.yaml 并填入真实信息
+
+# 12306账号配置
+12306:
+  - username: "your_phone_number"
+    password: "your_password"
+  - username: "another_account"
+    password: "another_password"
+
+# 大麦网账号配置
+damai:
+  - username: "your_phone_number"
+    password: "your_password"
+    # 可选：cookie文件路径（如已登录可直接使用cookie）
+    cookie_file: ""
+
+# 摩天轮账号配置
+摩天轮:
+  - username: "your_phone_number"
+    password: "your_password"
+    cookie_file: ""
+
+# 猫眼账号配置
+maoyan:
+  - username: "your_phone_number"
+    password: "your_password"
+    cookie_file: ""
+
+# 淘票票账号配置
+taopiaopiao:
+  - username: "your_phone_number"
+    password: "your_password"
+    cookie_file: ""

@@ -1,0 +1,46 @@
+# 抢票工具配置文件
+# 复制此文件为 settings.yaml 并根据需要修改
+
+# 通知设置
+notification:
+  # 是否启用桌面通知
+  desktop: true
+  # 是否启用声音提醒
+  sound: true
+  # 通知方式：desktop, email, wechat (暂只支持desktop)
+  methods:
+    - desktop
+
+# 浏览器设置
+browser:
+  # 使用的浏览器: chrome, firefox, edge
+  type: "chrome"
+  # 是否使用无头模式（不显示浏览器窗口）
+  headless: false
+  # 浏览器驱动路径（留空自动下载）
+  driver_path: ""
+
+# 重试设置
+retry:
+  # 最大重试次数
+  max_attempts: 100
+  # 重试间隔（秒）
+  interval: 0.5
+  # 网络请求超时时间（秒）
+  timeout: 10
+
+# 日志设置
+logging:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR
+  level: "INFO"
+  # 日志文件路径
+  file: "logs/ticket_grabber.log"
+
+# 验证码设置
+captcha:
+  # 是否自动识别验证码
+  auto_recognize: true
+  # 验证码识别失败时是否手动输入
+  manual_input: true
+  # 验证码图片保存路径
+  save_path: "screenshots/"
